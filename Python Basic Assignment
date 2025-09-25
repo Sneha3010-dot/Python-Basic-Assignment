@@ -1,0 +1,305 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "3e08ae89-e983-47ed-b5b5-6a369dd1ab7f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Today the whether is too good\n"
+     ]
+    }
+   ],
+   "source": [
+    "message = \"Today the whether is too good\"\n",
+    "print(message)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "3d41e3c5-951e-43f1-b873-9909f7f7cba9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Today the whether is really nice\n"
+     ]
+    }
+   ],
+   "source": [
+    "message = \"Today the whether is too good\"\n",
+    "#chage the value of variable\n",
+    "message = \"Today the whether is really nice\"\n",
+    "print(message)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "f5356771-7c93-492f-981d-95d387bab26b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Eric, would you like to learn some Python today?\n"
+     ]
+    }
+   ],
+   "source": [
+    "name = \"Eric\"\n",
+    "print(f\"Hello {name}, would you like to learn some Python today?\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "692e7532-f186-4a0f-bb1d-b9f0feced692",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Ratan Tata once said, \"The only way to win is to not be afraid of losing.\"\n"
+     ]
+    }
+   ],
+   "source": [
+    "print('Ratan Tata once said, \"The only way to win is to not be afraid of losing.\"')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "8928bc8a-6f97-43ab-a9a3-9c900dd234c7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Ratan Tata once said, \"The only way to win is to not be afraid of losing.\"\n"
+     ]
+    }
+   ],
+   "source": [
+    "famous_person = \"Ratan Tata\"\n",
+    "message = f'{famous_person} once said, \"The only way to win is to not be afraid of losing.\"'\n",
+    "print(message)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "8683d1cd-3377-4cad-8dc3-7a01d0e9eea6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "8\n",
+      "8\n",
+      "8\n",
+      "8.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(5+3) #Addition\n",
+    "print (10-2) #Substraction\n",
+    "print(4*2) #Multiplication\n",
+    "print(16/2) # Division"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "7a1a0c93-38b0-472c-b00c-edb316f5b3b6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "My favourite number is 3.\n"
+     ]
+    }
+   ],
+   "source": [
+    "favourite_number = 3\n",
+    "message = f\"My favourite number is {favourite_number}.\"\n",
+    "print(message)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "1d286da1-92dc-40fa-a008-c9f4366f895f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Ratan Tata once said, \"The only way to win is to not be afraid of losing.\"\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Name = Snehal Deshmukh\n",
+    "#Date = 25/09/2025\n",
+    "#This program stores a famous person's name and a quote, then prints it as a message.\n",
+    "famous_person = \"Ratan Tata\"\n",
+    "message = f'{famous_person} once said, \"The only way to win is to not be afraid of losing.\"'\n",
+    "print(message)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "a171046e-d52a-4e03-a370-01de96d11109",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "My favourite number is 3.\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Name = Snehal Deshmukh\n",
+    "#Date = 25/09/2025\n",
+    "#This program stores a famous person's name and a quote, then prints it as a message.\n",
+    "favourite_number = 3\n",
+    "message = f\"My favourite number is {favourite_number}.\"\n",
+    "print(message)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "e7523d52-90cc-4026-bfe7-a9900e949cb3",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Kanchan\n",
+      "Sanvee\n",
+      "Anika\n",
+      "Diksha\n",
+      "Rahul\n",
+      "Amit\n"
+     ]
+    }
+   ],
+   "source": [
+    "names = [\"Kanchan\", \"Sanvee\", \"Anika\",\"Diksha\",\"Rahul\", \"Amit\"]\n",
+    "print(names[0])\n",
+    "print(names[1])\n",
+    "print(names[2])\n",
+    "print(names[3])\n",
+    "print(names[4])\n",
+    "print(names[5])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "319880b5-7507-46b7-aadb-6dc7e831a33b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Kanchan, hope you're having a great day!\n",
+      "Hello Sanvee, hope you're having a great day!\n",
+      "Hello Anika, hope you're having a great day!\n",
+      "Hello Diksha, hope you're having a great day!\n",
+      "Hello Rahul, hope you're having a great day!\n",
+      "Hello Amit, hope you're having a great day!\n"
+     ]
+    }
+   ],
+   "source": [
+    "names = [\"Kanchan\", \"Sanvee\", \"Anika\",\"Diksha\",\"Rahul\", \"Amit\"]\n",
+    "print(f\"Hello {names[0]}, hope you're having a great day!\")\n",
+    "print(f\"Hello {names[1]}, hope you're having a great day!\")\n",
+    "print(f\"Hello {names[2]}, hope you're having a great day!\")\n",
+    "print(f\"Hello {names[3]}, hope you're having a great day!\")\n",
+    "print(f\"Hello {names[4]}, hope you're having a great day!\")\n",
+    "print(f\"Hello {names[5]}, hope you're having a great day!\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 28,
+   "id": "54cc33b2-d5c0-4cd8-87ff-ef1839fef30a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "I would like to own a Royal Enfield motorcycle.\n",
+      "I would like to own a Harley-Davidson motorcycle.\n",
+      "I would like to own a Ducati motorcycle.\n",
+      "I would like to own a Yamaha R15 motorcycle.\n",
+      "I would like to own a KTM Duke motorcycle.\n"
+     ]
+    }
+   ],
+   "source": [
+    "motorcycles = [\"Royal Enfield\", \"Harley-Davidson\", \"Ducati\", \"Yamaha R15\", \"KTM Duke\"]\n",
+    "print(f\"I would like to own a {motorcycles[0]} motorcycle.\")\n",
+    "print(f\"I would like to own a {motorcycles[1]} motorcycle.\")\n",
+    "print(f\"I would like to own a {motorcycles[2]} motorcycle.\")\n",
+    "print(f\"I would like to own a {motorcycles[3]} motorcycle.\")\n",
+    "print(f\"I would like to own a {motorcycles[4]} motorcycle.\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4d8af70e-8eeb-4c5d-b2cf-4b6514b9176c",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
